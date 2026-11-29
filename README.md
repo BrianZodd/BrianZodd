@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/readme-banner.svg" alt="Brian Gomez, developer" width="100%">
+  <img src=".github/readme-banner.webp" alt="Brian Gomez, developer" width="100%">
 </p>
 
 # Brian Gomez
