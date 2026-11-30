@@ -45,25 +45,23 @@ Most of these repos are private while I am still building them, so each name lin
 
 * [**Alfred**](https://brianzodd.com/projects/alfred/) started as a second brain in plain markdown, run by an AI agent that files what I tell it, asks when something is missing and pushes back when something new contradicts what is already there. Since July 2026 it is also an app on top of those same files, covering things like check-ins, habits, training, nutrition, tasks, goals and finance, and the files stay readable in any editor.
 
-## Apps
+* [**Venture**](https://brianzodd.com/projects/venture/) is my AI system for starting and running businesses. Diana, the agent in the workspace, works with the research, templates and records I keep there. It holds long readiness templates for each kind of business, a map of 1,690 tools in 46 sections, and a pipeline where a new project gets staged with its brief and spec and then moved out to its own repo once the real building starts.
+
+## Apps & Platforms
 
 * [**Crucible**](https://usecrucible.app) is a habits and accountability app that gives getting your life together the structure of a video game and the look of Greco-Roman discipline. It runs on a 91-day program of daily trials like sleep, training, reading and meditation, with streaks, XP, levels, achievements and a champion you build up over time. It is React Native with Expo and Supabase, for Android and iOS, and it is still in development.
 
 * [**Avalon**](https://brianzodd.com/projects/avalon/) is a nutrition tracker for people who care what is in their food and not only how much of it they ate. It tracks macros and micronutrients against targets set from your own profile and reads ingredient lists for things like seed oils, added sugar and artificial sweeteners, and its first rule is that it states facts and never verdicts. It is in development and will ship on iOS and Android.
 
-* [**Venture**](https://brianzodd.com/projects/venture/) is where I start a business with the homework already done. It holds long readiness templates for each kind of business, a map of 1,690 tools in 46 sections, and a pipeline where a new project gets staged with its brief and spec and then moved out to its own repo once the real building starts.
+## Tools
 
-## Open source
-
-* [**Gladius**](https://brianzodd.com/projects/gladius/) is a wallpaper picker for Windows that only exists for a few seconds at a time. I press a hotkey, a translucent strip of my wallpapers drops over the desktop, I pick one with the keyboard and the app closes. It is one Python file using PySide6, it is a from-scratch Windows port of hyprquickpaper from Linux, and it is MIT licensed, [repo here](https://github.com/BrianZodd/Gladius).
-
-## Content
-
-* [**Envoy**](https://brianzodd.com/projects/envoy/) is where my content gets planned, researched and prepared for X, YouTube, Instagram, TikTok and LinkedIn. DaVinci Resolve does the editing and Envoy is everything around it, the media library, the pipelines for downloading reference media, building thumbnails and doing trend research, and the strategy for each account. Its main rule is that photos of me are never retouched or put through image generation.
-
-## My machines
+* [**Gladius**](https://brianzodd.com/projects/gladius/) is a wallpaper picker for Windows that only exists for a few seconds at a time. I press a hotkey, a translucent strip of my wallpapers drops over the desktop, I pick one with the keyboard and the app closes. It is one Python file using PySide6, it is a from-scratch Windows port of hyprquickpaper from Linux, and it is released as open source under the MIT license, [repo here](https://github.com/BrianZodd/Gladius).
 
 * [**Anvil and Hammer**](https://brianzodd.com/projects/machine-as-code/) are my laptop and my main desktop, each kept as its own repo. They hold the tiling window manager setup with komorebi and YASB, the Windhawk mods, terminal and editor settings, app lists and the scripts that put it all back, so a reinstall costs me an afternoon and not a month.
+
+## Content & Brand
+
+* [**Envoy**](https://brianzodd.com/projects/envoy/) is where my content gets planned, researched and prepared for X, YouTube, Instagram, TikTok and LinkedIn. DaVinci Resolve does the editing and Envoy is everything around it, the media library, the pipelines for downloading reference media, building thumbnails and doing trend research, and the strategy for each account. Its main rule is that photos of me are never retouched or put through image generation.
 
 ## What I build with
 
