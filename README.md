@@ -37,7 +37,7 @@ I am a developer, and most of what I build started as something I needed in my o
 
 Most of these repos are private while I am still building them, so each name links to its own page on [brianzodd.com](https://brianzodd.com/projects/) instead, where I go over what it is, how it is built, screenshots and a dated log of the build.
 
-## AI systems
+## AI Systems
 
 * [**Pantheon**](https://brianzodd.com/projects/pantheon/) is an AI harness, the program that sits between a model and my machine. A local model through Ollama or LM Studio, or a cloud model if I give it a key, can read and edit files, run commands, drive a browser, use MCP connectors and hand work off to a crew of agents, and anything with side effects has to get through a permission gate first. It is a Windows desktop app at version 2.0, built as if it will be released but not released.
 
@@ -57,7 +57,7 @@ Most of these repos are private while I am still building them, so each name lin
 
 * [**Gladius**](https://brianzodd.com/projects/gladius/) is a wallpaper picker for Windows that only exists for a few seconds at a time. I press a hotkey, a translucent strip of my wallpapers drops over the desktop, I pick one with the keyboard and the app closes. It is one Python file using PySide6, it is a from-scratch Windows port of hyprquickpaper from Linux, and it is released as open source under the MIT license, [repo here](https://github.com/BrianZodd/Gladius).
 
-* [**Anvil and Hammer**](https://brianzodd.com/projects/machine-as-code/) are my laptop and my main desktop, each kept as its own repo. They hold the tiling window manager setup with komorebi and YASB, the Windhawk mods, terminal and editor settings, app lists and the scripts that put it all back, so a reinstall costs me an afternoon and not a month.
+* [**Hammer and Anvil**](https://brianzodd.com/projects/machine-as-code/) are my main desktop and my laptop, each kept as its own repo. They hold the tiling window manager setup with komorebi and YASB, the Windhawk mods, terminal and editor settings, app lists and the scripts that put it all back, so a reinstall costs me an afternoon and not a month.
 
 ## Content & Brand
 
